@@ -171,9 +171,9 @@
       "gh_commit_f301f1376712926355dee226b50f35f92ad533d4"
     ]
   },
-  "lastRunTimestamp": "2026-12-07T11:54:29.898Z",
+  "lastRunTimestamp": "2026-12-08T01:21:19.556Z",
   "consecutiveFailures": {
-    "nitter": 720,
+    "nitter": 721,
     "aggregator": 0,
     "telegram": 0,
     "github": 0
